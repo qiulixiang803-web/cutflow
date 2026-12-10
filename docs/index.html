@@ -629,18 +629,21 @@ footer small{width:100%;font:9px/1.5 var(--mono);color:var(--muted);letter-spaci
   <div class="wrap">
     <p class="kicker">08 / 开始</p>
     <h2>先看一遍，<br>再决定要不要用。</h2>
-    <p class="cta-lead">不会写代码也能用。把下面这句话复制给你的 AI，它会先检查环境，再一步一步带你跑。</p>
+    <p class="cta-lead">不会写代码也能用。把下面这句话复制给你的 AI，它会读仓库里的说明，先检查环境，再一步一步问你。</p>
     <div class="copy-box">
-      <pre id="installPrompt">请帮我在 Mac 上搭一套本地视频剪辑工作流：
-先用中文检查 ffmpeg、ffprobe、uv、mlx-whisper 和 ChatCut 能不能用，缺什么告诉我怎么装。
-然后按「选片、审片、选封面、授权发布」四步带我跑，每一步先给我看结果再继续。
+      <pre id="installPrompt">请把这个仓库克隆到我的 Mac，并带我跑通：
+https://github.com/qiulixiang803-web/cutflow
+
+先完整读 AGENTS.md，再按「启动问卷.md」问我几个问题，生成配置。
+缺的工具你能装就装；需要我登录、付费、扫码或授权的，先停下来用中文告诉我。
+装好后运行自检，用大白话告诉我结果和下一步。
 不要改我的原始录像；发布只设定时，不要立即发。</pre>
       <button class="btn primary" id="copyPrompt" type="button">复制这句话</button>
     </div>
     <p class="copy-note">粘贴给 Claude Code / Codex / Cursor CLI / Pi 任一 AI。需要登录、付费或授权时，它会停下来问你。</p>
     <div class="cta-actions">
       <a class="btn primary" href="#flow">回到演示</a>
-      <a class="btn ghost" href="https://github.com/qiulixiang803-web/cutflow" target="_blank" rel="noopener">看页面源码 ↗</a>
+      <a class="btn ghost" href="https://github.com/qiulixiang803-web/cutflow" target="_blank" rel="noopener">打开 GitHub 仓库 ↗</a>
     </div>
     <p class="cta-note">Mac（Apple 芯片）· 需要 ChatCut · 本地运行</p>
   </div>
@@ -655,7 +658,7 @@ footer small{width:100%;font:9px/1.5 var(--mono);color:var(--muted);letter-spaci
       <a href="https://github.com/qiulixiang803-web/cutflow" target="_blank" rel="noopener">GitHub</a>
       <a href="https://qiuxl.com" target="_blank" rel="noopener">个人网站</a>
     </div>
-    <small>© 2026 邱李香 · 页面与文案为原创</small>
+    <small>© 2026 邱李香 · 页面与文案为原创，工作流实现见仓库</small>
   </div>
 </footer>
 

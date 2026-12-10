@@ -1,0 +1,51 @@
+# 本地配置与密钥痕迹
+配置.json
+.env
+.env.*
+*.pem
+*.key
+
+# 业务数据与运行产物（切勿提交）
+data/sop.db
+data/sop.db-*
+data/autoip.db
+data/待办.md
+data/.watch_state.json
+data/notion_backup/
+data/备份/
+data/运行日志/
+data/**/*.db
+data/**/*.log
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+.claude/settings.local.json
+
+# 用户文件夹:只上传说明,不上传内容
+待加工/*
+!待加工/README.md
+成片/*
+!成片/README.md
+参考/封面/*
+!参考/封面/README.md
+参考/视频风格/*
+!参考/视频风格/README.md
+学习/*
+!学习/README.md
+工作区/*
+!工作区/README.md
+
+# 临时媒体
+*.mp4
+*.mov
+*.wav
+*.srt
+tmp/
+.tmp/
+*.mkv
+*.m4v
+*.m4a
