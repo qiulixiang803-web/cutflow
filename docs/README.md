@@ -13,4 +13,5 @@ python3 -m http.server 8092
 ## 文件
 
 - `index.html`：单文件页面，样式、脚本、图标全部内联
+- `assets/workbench.png`：真实工作台截图
 - `.nojekyll`：让 GitHub Pages 直接按静态文件发布
